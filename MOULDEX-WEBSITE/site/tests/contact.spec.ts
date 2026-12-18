@@ -43,7 +43,7 @@ test.describe('contact page and enquiry form', () => {
     const mailto = await form.getAttribute('data-last-mailto');
     expect(mailto).toBeTruthy();
     expect(mailto).toContain('mailto:info@mouldexprecast.com');
-    expect(mailto).toContain('Precast%20Claddings');
+    expect(mailto).toContain('Precast%20Cladding%20Contractor');
     expect(mailto).toContain('Test%20Engineer');
     expect(mailto).toContain('engineer%40example.com');
     expect(mailto).toContain('12-storey');
@@ -62,6 +62,13 @@ test.describe('contact page and enquiry form', () => {
     const mailto = await form.getAttribute('data-last-mailto');
     expect(mailto).toBeTruthy();
     expect(mailto).not.toContain('undefined');
+  });
+
+  test('form avoids a static mailto action and explains its no-JS state', async ({ request }) => {
+    const response = await request.get('/en/contact/');
+    const html = await response.text();
+    expect(html).not.toContain('action="mailto:');
+    expect(html).toContain('This form needs JavaScript to prepare the email draft.');
   });
 
   test('contact page has no horizontal overflow on mobile', async ({ page }) => {

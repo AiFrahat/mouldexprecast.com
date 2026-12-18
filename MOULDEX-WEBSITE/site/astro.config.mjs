@@ -12,7 +12,7 @@ export default defineConfig({
   trailingSlash: 'always',
   build: {
     format: 'directory',
-    inlineStylesheets: 'auto',
+    inlineStylesheets: 'always',
   },
   i18n: {
     defaultLocale: 'en',
@@ -32,6 +32,15 @@ export default defineConfig({
         locales: { en: 'en', ar: 'ar' },
       },
       filter: (page) => !page.includes('/404'),
+      serialize: (item) => {
+        const links = item.links ?? [];
+        const english = links.find((link) => link.lang === 'en');
+        if (!english || links.some((link) => link.lang === 'x-default')) return item;
+        return {
+          ...item,
+          links: [...links, { lang: 'x-default', url: english.url }],
+        };
+      },
     }),
   ],
 });

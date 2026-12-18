@@ -20,7 +20,7 @@ test.describe('images and brand assets', () => {
       const failed: string[] = [];
       page.on('response', (response) => {
         const url = response.url();
-        if (/\.(jpe?g|png|webp|ico|svg)(\?|$)/i.test(url) && response.status() >= 400) {
+        if (/\.(jpe?g|png|webp|avif|ico|svg)(\?|$)/i.test(url) && response.status() >= 400) {
           failed.push(`${response.status()} ${url}`);
         }
       });
@@ -60,6 +60,12 @@ test.describe('images and brand assets', () => {
   test('logo, favicon and social image are served', async ({ request }) => {
     const assets = [
       '/brand/mouldex-logo-full.png',
+      '/brand/mouldex-logo-160.png',
+      '/brand/mouldex-logo-256.png',
+      '/brand/mouldex-logo-160.webp',
+      '/brand/mouldex-logo-256.webp',
+      '/brand/mouldex-logo-160.avif',
+      '/brand/mouldex-logo-256.avif',
       '/brand/mouldex-logo-reversed-160.png',
       '/favicon.ico',
       '/favicon-32.png',
@@ -75,7 +81,16 @@ test.describe('images and brand assets', () => {
 
   test('header and footer use the supplied logo', async ({ page }) => {
     await page.goto('/en/');
-    await expect(page.locator('.brand img')).toHaveAttribute('src', '/brand/mouldex-logo-full.png');
+    await expect(page.locator('.brand img')).toHaveAttribute('src', '/brand/mouldex-logo-256.png');
+    await expect(page.locator('.brand img')).toHaveAttribute('srcset', /mouldex-logo-160\.png/);
+    await expect(page.locator('.brand picture source[type="image/avif"]')).toHaveAttribute(
+      'srcset',
+      /mouldex-logo-160\.avif/,
+    );
+    await expect(page.locator('.brand picture source[type="image/webp"]')).toHaveAttribute(
+      'srcset',
+      /mouldex-logo-160\.webp/,
+    );
     await expect(page.locator('.site-footer img')).toHaveAttribute(
       'src',
       '/brand/mouldex-logo-reversed-160.png',

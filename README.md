@@ -39,7 +39,7 @@ Plus `404.html` (bilingual) and the `/` → `/en/` redirect.
 
 | Path | Contents |
 | --- | --- |
-| `index.html`, `en/`, `ar/`, `_astro/`, `brand/`, `images/`, `fonts/`, `404.html`, `favicon*`, `og-image.jpg`, `robots.txt`, `sitemap*.xml`, `site.webmanifest` | **Published static build** (do not edit by hand) |
+| `index.html`, `en/`, `ar/`, `_astro/`, `brand/`, `images/`, `og/`, `fonts/`, `404.html`, `favicon*`, `og-image.jpg`, `robots.txt`, `sitemap*.xml`, `site.webmanifest` | **Published static build** (do not edit by hand) |
 | `CNAME` | GitHub Pages custom domain (`mouldexprecast.com`) |
 | `.nojekyll` | Required so GitHub Pages serves the `_astro/` directory as-is |
 | `MOULDEX-WEBSITE/site/` | Astro 5 source project (pages, bilingual content model, tests) |
@@ -52,7 +52,7 @@ Plus `404.html` (bilingual) and the `/` → `/en/` redirect.
 ```powershell
 cd MOULDEX-WEBSITE\site
 npm install                 # first time only
-npm test                    # builds + runs the 210-test Playwright suite
+npm test                    # builds + runs the 222-test Playwright suite
 npm run build               # -> MOULDEX-WEBSITE/site/dist
 cd ..\..
 robocopy "MOULDEX-WEBSITE\site\dist" "." /E   # copy the build to the repository root
@@ -99,8 +99,9 @@ review of the Arabic copy.
 ## Tests
 
 `MOULDEX-WEBSITE/site` ships a Playwright suite (Chrome, desktop + mobile): routes and metadata,
-bilingual rendering, every image and alt text, logo/favicon/OG assets, navigation and mobile dialog,
-responsive layout at 360–1440 px, project filters, contact form `mailto:` behaviour, a privacy scan
-for excluded internal records, and axe-core WCAG 2.0/2.1 A/AA scans. Last run: **203 passed,
-7 device-specific skips, 0 failed; 0 serious/critical axe violations**.
+SEO output and JSON-LD, OG social cards, bilingual rendering, every image and alt text,
+logo/favicon/OG assets, navigation and mobile dialog, responsive layout at 360–1440 px, project
+filters, contact form `mailto:` behaviour, a privacy scan for excluded internal records, and
+axe-core WCAG 2.0/2.1 A/AA scans. Last run: **210 passed, 12 device-specific skips, 0 failed;
+0 serious/critical axe violations**.
 

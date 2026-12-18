@@ -28,14 +28,14 @@ const generalLabel = pick(ui.serviceOther, lang);
 
   <form
     class="form"
-    action={`mailto:${contact.email}`}
-    method="post"
-    enctype="text/plain"
     data-contact-form
     data-email={contact.email}
     data-subject-prefix={subjectPrefix}
     data-general-label={generalLabel}
   >
+    <noscript>
+      <p class="form__note">{pick(ui.noscript, lang)}</p>
+    </noscript>
     <div class="form__row form__row--2">
       <div class="field">
         <label for="contact-name"

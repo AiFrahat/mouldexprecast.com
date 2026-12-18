@@ -54,14 +54,27 @@ const serviceLinks = services.items.map((item) => ({
 
   <div class="container header__inner">
     <a class="brand" href={homeHref} aria-label={pick(site.brand.name, lang)}>
-      <img
-        src="/brand/mouldex-logo-full.png"
-        width="709"
-        height="480"
-        alt={pick(site.brand.name, lang)}
-        fetchpriority="high"
-        decoding="async"
-      />
+      <picture>
+        <source
+          type="image/avif"
+          srcset="/brand/mouldex-logo-160.avif 236w, /brand/mouldex-logo-256.avif 378w"
+          sizes="(max-width: 720px) 80px, 120px"
+        />
+        <source
+          type="image/webp"
+          srcset="/brand/mouldex-logo-160.webp 236w, /brand/mouldex-logo-256.webp 378w"
+          sizes="(max-width: 720px) 80px, 120px"
+        />
+        <img
+          src="/brand/mouldex-logo-256.png"
+          srcset="/brand/mouldex-logo-160.png 236w, /brand/mouldex-logo-256.png 378w"
+          sizes="(max-width: 720px) 80px, 120px"
+          width="378"
+          height="256"
+          alt={pick(site.brand.name, lang)}
+          decoding="async"
+        />
+      </picture>
     </a>
 
     <nav class="nav" aria-label={pick(ui.primaryNavAria, lang)}>
@@ -185,6 +198,10 @@ const serviceLinks = services.items.map((item) => ({
 </div>
 
 <style>
+  .brand picture {
+    display: flex;
+  }
+
   .nav__menu-label {
     padding: 0.35rem 0.85rem 0.6rem;
     font-family: var(--font-latin);

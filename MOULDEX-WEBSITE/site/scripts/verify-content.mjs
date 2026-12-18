@@ -127,8 +127,14 @@ for (const name of imageNames) referenced.add(name);
 
 for (const entry of files.images) {
   for (const variant of entry.variants) {
-    const file = path.join(publicDir, variant.file.replace(/^\//, ''));
-    if (!existsSync(file)) errors.push(`missing image file: ${variant.file}`);
+    for (const fileRef of [
+      variant.file,
+      variant.file.replace(/\.jpg$/, '.webp'),
+      variant.file.replace(/\.jpg$/, '.avif'),
+    ]) {
+      const file = path.join(publicDir, fileRef.replace(/^\//, ''));
+      if (!existsSync(file)) errors.push(`missing image file: ${fileRef}`);
+    }
   }
 }
 

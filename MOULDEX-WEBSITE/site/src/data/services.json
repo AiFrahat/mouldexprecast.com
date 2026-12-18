@@ -5,8 +5,8 @@
       "ar": "ما نقوم به"
     },
     "title": {
-      "en": "Six precast service lines",
-      "ar": "ستة خطوط خدمات في الخرسانة سابقة الصب"
+      "en": "Precast Installation Services in Dubai & the UAE",
+      "ar": "خدمات تركيب البريكاست في دبي والإمارات"
     },
     "lead": {
       "en": "From facade cladding to hollow core slabs, Mouldex delivers precast contracting packages for commercial, civil and residential projects across Dubai and the GCC.",
@@ -25,12 +25,16 @@
       "ar": "ما تشمله هذه الخدمة"
     },
     "metaTitle": {
-      "en": "Precast services",
-      "ar": "خدمات الخرسانة سابقة الصب"
+      "en": "Precast Installation Services Dubai & UAE",
+      "ar": "خدمات تركيب البريكاست في دبي والإمارات"
     },
     "metaDescription": {
-      "en": "Precast claddings, load-bearing structures, villas, hollow core slabs, precast boundary walls and joints sealant works delivered by Mouldex Precast Contracting L.L.C in Dubai, UAE.",
-      "ar": "تكسيات سابقة الصب وهياكل حاملة للأحمال وفلل وبلاطات مجوفة وأسوار وأعمال إحكام فواصل، تنفذها MOULDEX PRECAST CONTRACTING L.L.C في دبي، الإمارات العربية المتحدة."
+      "en": "Precast installation services in Dubai and the UAE: cladding, load-bearing structures, villas, hollow core slabs, boundary walls and joint sealant works.",
+      "ar": "خدمات تركيب الخرسانة سابقة الصب (البريكاست) في دبي والإمارات: تكسيات، هياكل حاملة، فلل، بلاطات هولوكور، أسوار، وإحكام فواصل."
+    },
+    "listTitle": {
+      "en": "Six precast service lines",
+      "ar": "ستة خطوط خدمات في الخرسانة سابقة الصب"
     }
   },
   "items": [
@@ -55,11 +59,12 @@
       ],
       "en": {
         "eyebrow": "Facades and envelopes",
-        "title": "Precast Claddings",
+        "title": "Precast Cladding Contractor in Dubai & the UAE",
         "summary": "Factory-cast concrete cladding for high-rise towers and commercial structures, installed as a complete facade package.",
         "body": [
           "Precast cladding panels are factory-cast concrete elements that form the outer envelope of a building. Casting off site lets the facade be produced and finished under controlled conditions while the structure rises on site, and the panels are then erected and aligned by the precast contractor.",
-          "Mouldex has delivered precast cladding across the Madinat Jumeirah Living phases 3b, 4, 6b and 7, and precast cladding panels for the Sheikh Zayed National Museum Water Body Facility."
+          "Mouldex has delivered precast cladding across the Madinat Jumeirah Living phases 3b, 4, 6b and 7, and precast cladding panels for the Sheikh Zayed National Museum Water Body Facility.",
+          "For a cladding package, the published scope covers facade panel installation, erection and alignment for towers, commercial buildings and civic facilities. Share the project name, location, consultant, main contractor and the package you need so the team can confirm the next step."
         ],
         "capabilities": [
           "High-rise towers",
@@ -72,16 +77,17 @@
           "Commercial buildings",
           "Cultural and civic facilities"
         ],
-        "metaTitle": "Precast cladding contractor in Dubai",
-        "metaDescription": "Precast cladding panels for high-rise towers and commercial buildings, delivered by Mouldex Precast Contracting L.L.C in Dubai, UAE."
+        "metaTitle": "Precast Cladding Contractor Dubai",
+        "metaDescription": "Precast cladding installation for high-rise towers and commercial buildings in Dubai and the UAE, including facade panel erection and alignment."
       },
       "ar": {
         "eyebrow": "الواجهات والغلاف الخارجي",
-        "title": "التكسيات سابقة الصب",
+        "title": "تركيب واجهات بريكاست في دبي والإمارات",
         "summary": "تكسيات خرسانية مصبوبة في المصنع للأبراج الشاهقة والمنشآت التجارية، يجري تركيبها كحزمة واجهات متكاملة.",
         "body": [
           "ألواح التكسية سابقة الصب عناصر خرسانية تصب في المصنع وتشكل الغلاف الخارجي للمبنى. ويتيح الصب خارج الموقع إنتاج الواجهة وتشطيبها في ظروف محكومة أثناء بناء الهيكل في الموقع، ثم يتولى مقاول الخرسانة سابقة الصب تركيب الألواح ومحاذاتها.",
-          "نفذت MOULDEX أعمال تكسية سابقة الصب في مراحل Madinat Jumeirah Living 3b و4 و6b و7، إلى جانب ألواح تكسية سابقة الصب لمشروع Sheikh Zayed National Museum Water Body Facility."
+          "نفذت MOULDEX أعمال تكسية سابقة الصب في مراحل Madinat Jumeirah Living 3b و4 و6b و7، إلى جانب ألواح تكسية سابقة الصب لمشروع Sheikh Zayed National Museum Water Body Facility.",
+          "لحزمة تكسية بريكاست، أرسل اسم المشروع وموقعه واسم الاستشاري والمقاول الرئيسي ونطاق الأعمال المطلوب، ليتم توجيه الطلب إلى الخدمة المناسبة."
         ],
         "capabilities": [
           "الأبراج الشاهقة",
@@ -94,8 +100,8 @@
           "المباني التجارية",
           "المنشآت الثقافية والمدنية"
         ],
-        "metaTitle": "مقاول تكسيات سابقة الصب في دبي",
-        "metaDescription": "ألواح تكسية سابقة الصب للأبراج الشاهقة والمباني التجارية، تنفذها MOULDEX PRECAST CONTRACTING L.L.C في دبي، الإمارات العربية المتحدة."
+        "metaTitle": "مقاول واجهات بريكاست في دبي",
+        "metaDescription": "تركيب واجهات بريكاست سابقة الصب للأبراج الشاهقة والمباني التجارية في دبي والإمارات، بما يشمل تركيب الألواح والمحاذاة."
       }
     },
     {
@@ -119,11 +125,12 @@
       ],
       "en": {
         "eyebrow": "Structural precast",
-        "title": "Load-Bearing Structures",
+        "title": "Precast Load-Bearing Structures in Dubai & the UAE",
         "summary": "Precision precast elements that carry load, built and erected to the structural engineer's specification.",
         "body": [
           "Load-bearing precast elements transfer the loads of the building through the structure. Because they are cast and cured in a controlled environment, they can be produced to tight dimensional tolerances before they reach site.",
-          "Our reference works include precast staircases and wind-tower elements for Madinat Jumeirah Living: Phase 4, precast staircases for Beachgate by Address, and staircase packages for the Emaar Beachfront plots and the Hamdan Bin Rashid Cancer Hospital."
+          "Our reference works include precast staircases and wind-tower elements for Madinat Jumeirah Living: Phase 4, precast staircases for Beachgate by Address, and staircase packages for the Emaar Beachfront plots and the Hamdan Bin Rashid Cancer Hospital.",
+          "For a structural package, the published scope covers precast staircases, wind-tower elements and structural components installed and aligned to the structural engineer's specification. Share the project name, location, consultant, main contractor and elements required so the team can confirm the next step."
         ],
         "capabilities": [
           "Precast staircases",
@@ -136,16 +143,17 @@
           "Healthcare facilities",
           "Beachfront developments"
         ],
-        "metaTitle": "Precast load-bearing structures",
-        "metaDescription": "Precast load-bearing structures, staircases and wind tower elements delivered by Mouldex Precast Contracting L.L.C in Dubai, UAE."
+        "metaTitle": "Precast Load-Bearing Structures Dubai",
+        "metaDescription": "Precast load-bearing structures, staircases and wind-tower elements for projects in Dubai and the UAE, installed by Mouldex Precast."
       },
       "ar": {
         "eyebrow": "الخرسانة سابقة الصب الإنشائية",
-        "title": "الهياكل الحاملة للأحمال",
+        "title": "تركيب الهياكل الحاملة للأحمال سابقة الصب",
         "summary": "عناصر سابقة الصب عالية الدقة تحمل الأحمال، مصنوعة ومركبة وفق مواصفات المهندس الإنشائي.",
         "body": [
           "تنقل العناصر سابقة الصب الحاملة للأحمال أحمال المبنى عبر الهيكل. ولأن الصب والمعالجة يتمان في بيئة محكومة، يمكن إنتاجها بأبعاد بالغة الدقة قبل وصولها إلى الموقع.",
-          "تشمل أعمالنا المرجعية سلالم سابقة الصب وعناصر أبراج الهواء لمشروع Madinat Jumeirah Living: المرحلة 4، وسلالم سابقة الصب لمشروع Beachgate by Address، وحزم سلالم لقطع الأراضي في Emaar Beachfront ومشروع Hamdan Bin Rashid Cancer Hospital."
+          "تشمل أعمالنا المرجعية سلالم سابقة الصب وعناصر أبراج الهواء لمشروع Madinat Jumeirah Living: المرحلة 4، وسلالم سابقة الصب لمشروع Beachgate by Address، وحزم سلالم لقطع الأراضي في Emaar Beachfront ومشروع Hamdan Bin Rashid Cancer Hospital.",
+          "لحزمة الهياكل، أرسل اسم المشروع وموقعه واسم الاستشاري والمقاول الرئيسي والعناصر المطلوبة، ليتم مراجعة الطلب وفق نطاق التركيب المنشور."
         ],
         "capabilities": [
           "السلالم سابقة الصب",
@@ -158,8 +166,8 @@
           "المرافق الصحية",
           "مشاريع الواجهة البحرية"
         ],
-        "metaTitle": "هياكل حاملة للأحمال سابقة الصب",
-        "metaDescription": "هياكل حاملة للأحمال وسلالم وعناصر أبراج هواء سابقة الصب، تنفذها MOULDEX PRECAST CONTRACTING L.L.C في دبي، الإمارات العربية المتحدة."
+        "metaTitle": "تركيب هياكل خرسانية سابقة الصب في الإمارات",
+        "metaDescription": "تركيب الهياكل الخرسانية سابقة الصب والسلالم وعناصر أبراج الهواء في دبي والإمارات من MOULDEX PRECAST."
       }
     },
     {
@@ -182,11 +190,12 @@
       ],
       "en": {
         "eyebrow": "Residential precast",
-        "title": "Villas",
+        "title": "Precast Villas and GRC Installation in Dubai & the UAE",
         "summary": "Elegant, durable precast structures for villa projects and residential communities.",
         "body": [
           "Precast concrete gives villa developments a consistent architectural finish and a construction programme that runs independently of the structural frame. Elements are cast to the project's design, then delivered and installed on site.",
-          "Mouldex reference works include precast triangle elements for Bulgari Ocean Villas and GRC panels for the Lamborghini Villas project, alongside precast boundary walls for Elysian Mansions at Tilal Al Ghaf."
+          "Mouldex reference works include precast triangle elements for Bulgari Ocean Villas and GRC panels for the Lamborghini Villas project, alongside precast boundary walls for Elysian Mansions at Tilal Al Ghaf.",
+          "For a villa package, the published scope covers facade panels, feature and triangle elements, GRC installation and residential community works. Share the project name, location, consultant, main contractor and the villa package you need so the team can confirm the next step."
         ],
         "capabilities": [
           "Villa facade panels",
@@ -199,16 +208,17 @@
           "Waterfront villas",
           "Gated residential developments"
         ],
-        "metaTitle": "Precast villas and residential precast",
-        "metaDescription": "Precast villa structures, facade panels and feature elements by Mouldex Precast Contracting L.L.C, Dubai, UAE."
+        "metaTitle": "Precast Villa Contractor Dubai",
+        "metaDescription": "Precast villa facade panels, GRC elements and feature installation for residential projects in Dubai and the UAE by Mouldex Precast."
       },
       "ar": {
         "eyebrow": "الخرسانة سابقة الصب السكنية",
-        "title": "الفلل",
+        "title": "الفلل سابقة الصب وتركيب GRC",
         "summary": "هياكل سابقة الصب أنيقة ومتينة لمشاريع الفلل والمجتمعات السكنية.",
         "body": [
           "تمنح الخرسانة سابقة الصب مشاريع الفلل تشطيباً معمارياً متسقاً وبرنامج إنشاء يسير بشكل مستقل عن الهيكل الإنشائي. ويتم صب العناصر حسب تصميم المشروع، ثم تسليمها وتركيبها في الموقع.",
-          "تشمل أعمال MOULDEX المرجعية عناصر مثلثة سابقة الصب لمشروع Bulgari Ocean Villas وألواح GRC لمشروع Lamborghini Villas، إلى جانب أسوار خرسانية سابقة الصب لمشروع Elysian Mansions في Tilal Al Ghaf."
+          "تشمل أعمال MOULDEX المرجعية عناصر مثلثة سابقة الصب لمشروع Bulgari Ocean Villas وألواح GRC لمشروع Lamborghini Villas، إلى جانب أسوار خرسانية سابقة الصب لمشروع Elysian Mansions في Tilal Al Ghaf.",
+          "لحزمة الفلل، أرسل اسم المشروع وموقعه واسم الاستشاري والمقاول الرئيسي ونطاق أعمال الفلل المطلوب، ليتم توجيه الطلب إلى الخدمة المناسبة."
         ],
         "capabilities": [
           "ألواح واجهات الفلل",
@@ -221,8 +231,8 @@
           "فلل الواجهة البحرية",
           "المجمعات السكنية المسورة"
         ],
-        "metaTitle": "فلل سابقة الصب وخرسانة سكنية",
-        "metaDescription": "هياكل فلل وألواح واجهات وعناصر مميزة سابقة الصب، تنفذها MOULDEX PRECAST CONTRACTING L.L.C في دبي، الإمارات العربية المتحدة."
+        "metaTitle": "مقاول فلل بريكاست في دبي",
+        "metaDescription": "تركيب واجهات وعناصر الفلل سابقة الصب وألواح GRC للمجتمعات السكنية والفلل في دبي والإمارات من MOULDEX PRECAST."
       }
     },
     {
@@ -242,11 +252,12 @@
       ],
       "en": {
         "eyebrow": "Floors and roofs",
-        "title": "Hollow Core Slabs",
+        "title": "Hollow Core Slab Installation in Dubai & the UAE",
         "summary": "Advanced hollow core slab technology for efficient floors and roofs.",
         "body": [
           "Hollow core slabs are precast concrete floor and roof elements with longitudinal voids that reduce weight while keeping strength. They are installed quickly and give the structure a fast working platform for the trades that follow.",
-          "The company's awarded reference works include hollow core slabs for Al Lusaily Development Phase 01 at Me'aisem Second in Dubai."
+          "The company's awarded reference works include hollow core slabs for Al Lusaily Development Phase 01 at Me'aisem Second in Dubai.",
+          "For a floor package, the published scope covers hollow core slab installation, long-span floors and rapid installation for residential, commercial and large floor-plate projects. Share the project name, location, consultant, main contractor and the floor scope you are planning so the team can confirm the next step."
         ],
         "capabilities": [
           "Hollow core slabs",
@@ -258,16 +269,17 @@
           "Commercial developments",
           "Large floor plates"
         ],
-        "metaTitle": "Hollow core slabs in Dubai",
-        "metaDescription": "Hollow core slab supply and installation for efficient floors, by Mouldex Precast Contracting L.L.C, Dubai, UAE."
+        "metaTitle": "Hollow Core Slab Installation Dubai",
+        "metaDescription": "Hollow core slab installation for efficient floors and roofs in Dubai and the UAE by Mouldex Precast."
       },
       "ar": {
         "eyebrow": "الأرضيات والأسقف",
-        "title": "البلاطات المجوفة (الهولو كور)",
+        "title": "تركيب البلاطات المجوفة (الهولو كور)",
         "summary": "تقنية متقدمة للبلاطات المجوفة (الهولو كور) لأرضيات وأسقف عالية الكفاءة.",
         "body": [
           "البلاطات المجوفة (الهولو كور) عناصر أرضيات وأسقف من الخرسانة سابقة الصب تحتوي على فراغات طولية تخفف الوزن مع الحفاظ على المقاومة. ويتم تركيبها بسرعة، ما يوفر للهيكل منصة عمل سريعة للأعمال اللاحقة.",
-          "تشمل أعمال الشركة المرجعية المُرساة بلاطات مجوفة (هولو كور) لمشروع Al Lusaily Development المرحلة 01 في Me'aisem Second بدبي."
+          "تشمل أعمال الشركة المرجعية المُرساة بلاطات مجوفة (هولو كور) لمشروع Al Lusaily Development المرحلة 01 في Me'aisem Second بدبي.",
+          "لحزمة الأرضيات، أرسل اسم المشروع وموقعه واسم الاستشاري والمقاول الرئيسي ونطاق الأعمال المطلوب لمراجعة الطلب ضمن خدمات تركيب البلاطات المجوفة."
         ],
         "capabilities": [
           "البلاطات المجوفة (الهولو كور)",
@@ -279,8 +291,8 @@
           "المشاريع التجارية",
           "البلاطات الأرضية الواسعة"
         ],
-        "metaTitle": "البلاطات المجوفة (الهولو كور) في دبي",
-        "metaDescription": "توريد وتركيب البلاطات المجوفة (الهولو كور) لأرضيات عالية الكفاءة، تنفذها MOULDEX PRECAST CONTRACTING L.L.C في دبي، الإمارات العربية المتحدة."
+        "metaTitle": "تركيب البلاطات المجوفة (الهولو كور) في دبي",
+        "metaDescription": "تركيب البلاطات المجوفة (الهولو كور) للأرضيات والأسقف في دبي والإمارات من MOULDEX PRECAST."
       }
     },
     {
@@ -304,11 +316,12 @@
       ],
       "en": {
         "eyebrow": "Boundaries and privacy",
-        "title": "Precast Boundary Walls",
+        "title": "Precast Boundary Wall Installation in Dubai & the UAE",
         "summary": "Secure, durable boundary walls that give developments a consistent architectural edge.",
         "body": [
           "Precast boundary walls combine security and aesthetics: panels are cast to a repeatable finish, then installed along the perimeter of a development. The result is a consistent wall line that is quick to build and easy to maintain.",
-          "Reference works include boundary walls for Elysian Mansions at Tilal Al Ghaf, phases 1A, 1D and 1E at The Oasis, The Oasis Phase 1B Mirage Main Works, and precast boundary walls at the Al Kharafi and Palmiera Oasis projects."
+          "Reference works include boundary walls for Elysian Mansions at Tilal Al Ghaf, phases 1A, 1D and 1E at The Oasis, The Oasis Phase 1B Mirage Main Works, and precast boundary walls at the Al Kharafi and Palmiera Oasis projects.",
+          "For a perimeter package, the published scope covers boundary wall panel installation, community perimeter works and privacy and security walls. Share the project name, location, consultant, main contractor and the perimeter scope so the team can confirm the next step."
         ],
         "capabilities": [
           "Boundary wall panels",
@@ -321,16 +334,17 @@
           "Master-planned developments",
           "Landscape and public realm"
         ],
-        "metaTitle": "Precast boundary walls in Dubai",
-        "metaDescription": "Precast boundary wall installation for villa communities and master developments by Mouldex Precast Contracting L.L.C, Dubai, UAE."
+        "metaTitle": "Precast Boundary Wall Contractor Dubai",
+        "metaDescription": "Precast boundary wall installation for villa communities and master developments in Dubai and the UAE by Mouldex Precast."
       },
       "ar": {
         "eyebrow": "الحدود والخصوصية",
-        "title": "الأسوار الخرسانية سابقة الصب",
+        "title": "تركيب الأسوار الخرسانية سابقة الصب",
         "summary": "أسوار آمنة ومتينة تمنح المشاريع طابعاً معمارياً متسقاً.",
         "body": [
           "تجمع الأسوار الخرسانية سابقة الصب بين الأمان والجمال؛ إذ يتم صب الألواح بتشطيب قابل للتكرار ثم تركيبها على محيط المشروع، والنتيجة خط سور متسق سريع الإنشاء وسهل الصيانة.",
-          "تشمل الأعمال المرجعية أسواراً لمشروع Elysian Mansions في Tilal Al Ghaf، والمراحل 1A و1D و1E في The Oasis، ومشروع The Oasis Phase 1B Mirage Main Works، وأسواراً سابقة الصب في مشروعي Al Kharafi وPalmiera Oasis."
+          "تشمل الأعمال المرجعية أسواراً لمشروع Elysian Mansions في Tilal Al Ghaf، والمراحل 1A و1D و1E في The Oasis، ومشروع The Oasis Phase 1B Mirage Main Works، وأسواراً سابقة الصب في مشروعي Al Kharafi وPalmiera Oasis.",
+          "لحزمة الأسوار، أرسل اسم المشروع وموقعه واسم الاستشاري والمقاول الرئيسي ونطاق محيط المشروع المطلوب لمراجعة الطلب."
         ],
         "capabilities": [
           "ألواح الأسوار",
@@ -343,8 +357,8 @@
           "المشاريع المخططة بشكل متكامل",
           "تنسيق المواقع والفضاء العام"
         ],
-        "metaTitle": "أسوار خرسانية سابقة الصب في دبي",
-        "metaDescription": "تركيب أسوار خرسانية سابقة الصب لمجتمعات الفلل والمشاريع المتكاملة، تنفذها MOULDEX PRECAST CONTRACTING L.L.C في دبي، الإمارات العربية المتحدة."
+        "metaTitle": "مقاول أسوار بريكاست في دبي",
+        "metaDescription": "تركيب أسوار بريكاست للمجمعات السكنية والمشاريع المتكاملة في دبي والإمارات من MOULDEX PRECAST."
       }
     },
     {
@@ -361,11 +375,12 @@
       "relatedProjects": [],
       "en": {
         "eyebrow": "Weatherproofing and durability",
-        "title": "Precast Joints Sealant Works",
+        "title": "Precast Joint Sealant Works in Dubai & the UAE",
         "summary": "Joint sealing that protects precast structures and keeps facades weathertight.",
         "body": [
           "Precast elements meet at joints, and those joints are what keeps a facade weathertight. Sealant works cover joint preparation, the correct sealant system for the movement expected, and a clean, consistent finish that protects the structure over its service life.",
-          "Sealant works are delivered as part of the company's precast installation scope, alongside the cladding, wall and structural packages."
+          "Sealant works are delivered as part of the company's precast installation scope, alongside the cladding, wall and structural packages.",
+          "For a joint sealing package, the published scope covers joint preparation, sealant application, movement joint treatment and weatherproofing for facade panels, boundary walls and structural elements. Share the project name, location, consultant, main contractor and the joints to be treated so the team can confirm the next step."
         ],
         "capabilities": [
           "Joint preparation",
@@ -378,16 +393,17 @@
           "Boundary walls",
           "Structural precast elements"
         ],
-        "metaTitle": "Precast joints sealant works",
-        "metaDescription": "Precast joints sealant works that protect facades and structures, by Mouldex Precast Contracting L.L.C, Dubai, UAE."
+        "metaTitle": "Precast Joint Sealant Contractor UAE",
+        "metaDescription": "Precast joint preparation and sealant works for facades, boundary walls and structural elements in Dubai and the UAE by Mouldex Precast."
       },
       "ar": {
         "eyebrow": "العزل ضد العوامل الجوية والمتانة",
-        "title": "أعمال إحكام فواصل الخرسانة سابقة الصب",
+        "title": "أعمال إحكام فواصل الخرسانة سابقة الصب (البريكاست)",
         "summary": "إحكام الفواصل يحمي المنشآت سابقة الصب ويضمن واجهات محكمة ضد العوامل الجوية.",
         "body": [
           "تلتقي العناصر سابقة الصب عند الفواصل، وهذه الفواصل هي التي تحافظ على إحكام الواجهة ضد العوامل الجوية. وتشمل أعمال الإحكام تحضير الفواصل واختيار نظام الإحكام المناسب للحركة المتوقعة وتشطيباً نظيفاً ومتسقاً يحمي المنشأ طوال عمره الخدمي.",
-          "تأتي أعمال الإحكام ضمن نطاق تركيب الخرسانة سابقة الصب للشركة، إلى جانب حزم التكسية والأسوار والهياكل."
+          "تأتي أعمال الإحكام ضمن نطاق تركيب الخرسانة سابقة الصب للشركة، إلى جانب حزم التكسية والأسوار والهياكل.",
+          "لحزمة إحكام الفواصل، أرسل اسم المشروع وموقعه واسم الاستشاري والمقاول الرئيسي والفواصل المطلوب معالجتها لمراجعة الطلب."
         ],
         "capabilities": [
           "تحضير الفواصل",
@@ -400,8 +416,8 @@
           "الأسوار الخرسانية",
           "العناصر الإنشائية سابقة الصب"
         ],
-        "metaTitle": "أعمال إحكام فواصل سابقة الصب",
-        "metaDescription": "أعمال إحكام فواصل الخرسانة سابقة الصب التي تحمي الواجهات والمنشآت، تنفذها MOULDEX PRECAST CONTRACTING L.L.C في دبي، الإمارات العربية المتحدة."
+        "metaTitle": "إحكام فواصل البريكاست في الإمارات",
+        "metaDescription": "أعمال إحكام فواصل الخرسانة سابقة الصب (البريكاست) للواجهات والأسوار والعناصر الإنشائية في دبي والإمارات من MOULDEX PRECAST."
       }
     }
   ]

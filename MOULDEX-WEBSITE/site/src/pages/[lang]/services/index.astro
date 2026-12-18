@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHero from '../../../components/PageHero.astro';
+import SectionHead from '../../../components/SectionHead.astro';
 import ServiceCard from '../../../components/ServiceCard.astro';
 import CtaBand from '../../../components/CtaBand.astro';
 import { pages, services, site, localized, servicesPage, getNav } from '../../../lib/content';
@@ -24,6 +25,7 @@ const exploreLabel = pick(ui.exploreService, lang);
   title={pageCopy.metaTitle}
   description={pageCopy.metaDescription}
   path="services"
+  pageType="CollectionPage"
 >
   <PageHero
     lang={lang}
@@ -35,7 +37,12 @@ const exploreLabel = pick(ui.exploreService, lang);
 
   <section class="section" aria-labelledby="services-list">
     <div class="container">
-      <p class="lead section-head--wide" id="services-list">{pageCopy.intro}</p>
+      <SectionHead
+        title={pageCopy.listTitle}
+        lead={pageCopy.intro}
+        headingId="services-list"
+        class="mb-3"
+      />
       <div class="grid grid--3 mt-4">
         {services.items.map((service) => (
           <ServiceCard service={service} lang={lang} exploreLabel={exploreLabel} />

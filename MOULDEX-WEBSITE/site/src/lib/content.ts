@@ -129,6 +129,7 @@ export function servicesPage(lang: Lang) {
   return {
     eyebrow: pick(page.eyebrow, lang),
     title: pick(page.title, lang),
+    listTitle: pick(page.listTitle, lang),
     lead: pick(page.lead, lang),
     intro: pick(page.intro, lang),
     referenceTitle: pick(page.referenceTitle, lang),

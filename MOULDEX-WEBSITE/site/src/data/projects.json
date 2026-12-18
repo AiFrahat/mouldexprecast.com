@@ -5,8 +5,8 @@
       "ar": "المشاريع المرجعية"
     },
     "title": {
-      "en": "Seventeen reference projects across Dubai",
-      "ar": "17 مشروعاً مرجعياً في دبي"
+      "en": "Precast Projects in Dubai & the UAE",
+      "ar": "مشاريع البريكاست في دبي والإمارات"
     },
     "lead": {
       "en": "Precast cladding, boundary walls, staircases, villas and hollow core slabs delivered as part of the company's published project reference list.",
@@ -29,12 +29,12 @@
       "ar": "منقولة من قائمة المشاريع المرجعية في الملف التعريفي للشركة، وتظهر أسماء العميل والاستشاري والمقاول الرئيسي كما وردت في المصدر."
     },
     "metaTitle": {
-      "en": "Projects",
-      "ar": "مشاريعنا"
+      "en": "Precast Projects in Dubai & the UAE",
+      "ar": "مشاريع بريكاست في دبي والإمارات"
     },
     "metaDescription": {
-      "en": "Precast project references in Dubai: Madinat Jumeirah Living, Bulgari Ocean Villas, The Oasis, Beachgate by Address, Al Lusaily and more.",
-      "ar": "مراجع مشاريع سابقة الصب في دبي: Madinat Jumeirah Living وBulgari Ocean Villas وThe Oasis وBeachgate by Address وAl Lusaily وغيرها."
+      "en": "Precast project references in Dubai and the UAE covering cladding, staircases, villa elements, boundary walls and hollow core slabs.",
+      "ar": "مراجع مشاريع الخرسانة سابقة الصب (البريكاست) في دبي والإمارات: تكسيات، سلالم، عناصر فلل، أسوار، وبلاطات مجوفة."
     },
     "categories": [
       {
@@ -388,7 +388,7 @@
         }
       },
       "en": {
-        "title": "Madinat Jumeirah Living: Phase 4 cladding",
+        "title": "Madinat Jumeirah Living: Phase 4 Precast Cladding",
         "category": "Precast claddings",
         "summary": "Installation of precast cladding panels at Madinat Jumeirah Living: Phase 4.",
         "body": [
@@ -399,11 +399,11 @@
           "Installation of precast cladding panels",
           "Facade panel erection"
         ],
-        "metaTitle": "Madinat Jumeirah Living Phase 4 cladding",
-        "metaDescription": "Installation of precast cladding panels at Madinat Jumeirah Living: Phase 4, Dubai."
+        "metaTitle": "Madinat Jumeirah Living Phase 4 Cladding",
+        "metaDescription": "Precast cladding installation at Madinat Jumeirah Living Phase 4, Dubai. See the project scope, teams and related services."
       },
       "ar": {
-        "title": "تكسية الواجهات في المرحلة 4 من Madinat Jumeirah Living",
+        "title": "تكسية الواجهات سابقة الصب في المرحلة 4 من Madinat Jumeirah Living",
         "category": "التكسيات سابقة الصب",
         "summary": "تركيب ألواح تكسية سابقة الصب في مشروع Madinat Jumeirah Living: المرحلة 4.",
         "body": [
@@ -414,8 +414,8 @@
           "تركيب ألواح تكسية سابقة الصب",
           "تركيب ألواح الواجهات"
         ],
-        "metaTitle": "تكسية Madinat Jumeirah Living: المرحلة 4",
-        "metaDescription": "تركيب ألواح تكسية سابقة الصب في مشروع Madinat Jumeirah Living: المرحلة 4، دبي."
+        "metaTitle": "تكسية Madinat Jumeirah Living المرحلة 4",
+        "metaDescription": "تركيب تكسية سابقة الصب في Madinat Jumeirah Living المرحلة 4 بدبي. تعرّف على نطاق العمل والجهات والخدمات المرتبطة."
       }
     },
     {
@@ -442,7 +442,7 @@
         }
       },
       "en": {
-        "title": "Bulgari Ocean Villas triangle elements",
+        "title": "Bulgari Ocean Villas Precast Triangle Elements",
         "category": "Villas",
         "summary": "Installation of precast triangle panels at the Bulgari Villas project.",
         "body": [
@@ -453,8 +453,8 @@
           "Installation of precast triangle panels",
           "Villa facade elements"
         ],
-        "metaTitle": "Bulgari Ocean Villas precast triangle elements",
-        "metaDescription": "Installation of precast triangle panels at Bulgari Ocean Villas, Dubai."
+        "metaTitle": "Bulgari Ocean Villas Precast Elements",
+        "metaDescription": "Precast triangle element installation at Bulgari Ocean Villas, Dubai. See the project scope, teams and related services."
       },
       "ar": {
         "title": "العناصر المثلثة سابقة الصب في Bulgari Ocean Villas",
@@ -468,8 +468,8 @@
           "تركيب ألواح مثلثة سابقة الصب",
           "عناصر واجهات الفلل"
         ],
-        "metaTitle": "عناصر مثلثة سابقة الصب في Bulgari Ocean Villas",
-        "metaDescription": "تركيب ألواح مثلثة سابقة الصب في مشروع Bulgari Ocean Villas في دبي، الإمارات العربية المتحدة، من أعمال MOULDEX."
+        "metaTitle": "عناصر Bulgari Ocean Villas المثلثة",
+        "metaDescription": "تركيب عناصر مثلثة سابقة الصب في Bulgari Ocean Villas بدبي. تعرّف على نطاق العمل والجهات والخدمات المرتبطة."
       }
     },
     {
@@ -495,7 +495,7 @@
         }
       },
       "en": {
-        "title": "Lamborghini Villas GRC panels",
+        "title": "Lamborghini Villas GRC Panels",
         "category": "Villas",
         "summary": "Installation of GRC panels at the Lamborghini Villas project.",
         "body": [
@@ -505,8 +505,8 @@
           "Installation of GRC panels",
           "Villa facade panels"
         ],
-        "metaTitle": "Lamborghini Villas GRC panels",
-        "metaDescription": "Installation of GRC panels at the Lamborghini Villas project, Dubai."
+        "metaTitle": "Lamborghini Villas GRC Panels",
+        "metaDescription": "GRC panel installation at Lamborghini Villas, Dubai. See the project scope, teams and related villa services."
       },
       "ar": {
         "title": "ألواح GRC في مشروع Lamborghini Villas",
@@ -519,8 +519,8 @@
           "تركيب ألواح GRC",
           "ألواح واجهات الفلل"
         ],
-        "metaTitle": "ألواح GRC في مشروع Lamborghini Villas",
-        "metaDescription": "تركيب ألواح GRC في مشروع Lamborghini Villas في دبي، الإمارات العربية المتحدة، ضمن أعمال الخرسانة سابقة الصب التي تنفّذها MOULDEX."
+        "metaTitle": "ألواح GRC في Lamborghini Villas",
+        "metaDescription": "تركيب ألواح GRC في Lamborghini Villas بدبي. تعرّف على نطاق العمل والجهات وخدمات الفلل المرتبطة."
       }
     },
     {
@@ -547,7 +547,7 @@
         }
       },
       "en": {
-        "title": "Beachgate by Address staircases",
+        "title": "Beachgate by Address Precast Staircases",
         "category": "Load-bearing structures",
         "summary": "Installation of precast stairs at Beachgate by Address.",
         "body": [
@@ -556,8 +556,8 @@
         "scope": [
           "Installation of precast staircases"
         ],
-        "metaTitle": "Beachgate by Address precast staircases",
-        "metaDescription": "Installation of precast staircases at Beachgate by Address, Dubai."
+        "metaTitle": "Beachgate by Address Precast Staircases",
+        "metaDescription": "Precast staircase installation at Beachgate by Address, Dubai. See the project scope, teams and related services."
       },
       "ar": {
         "title": "السلالم سابقة الصب في Beachgate by Address",
@@ -569,8 +569,8 @@
         "scope": [
           "تركيب سلالم سابقة الصب"
         ],
-        "metaTitle": "سلالم سابقة الصب في Beachgate by Address",
-        "metaDescription": "تركيب سلالم خرسانية سابقة الصب في مشروع Beachgate by Address في دبي، الإمارات العربية المتحدة، من أعمال MOULDEX."
+        "metaTitle": "سلالم Beachgate by Address",
+        "metaDescription": "تركيب سلالم سابقة الصب في Beachgate by Address بدبي. تعرّف على نطاق العمل والجهات والخدمات المرتبطة."
       }
     },
     {
@@ -597,7 +597,7 @@
         }
       },
       "en": {
-        "title": "Palmiera, The Oasis boundary walls",
+        "title": "Palmiera, The Oasis Precast Boundary Walls",
         "category": "Precast boundary walls",
         "summary": "Installation of precast boundary walls at Palmiera Oasis, part of The Oasis development at Al Lusaily.",
         "body": [
@@ -606,11 +606,11 @@
         "scope": [
           "Installation of precast boundary walls"
         ],
-        "metaTitle": "Palmiera The Oasis precast boundary walls",
-        "metaDescription": "Installation of precast boundary walls at Palmiera Oasis, The Oasis development, Dubai."
+        "metaTitle": "Palmiera The Oasis Boundary Walls",
+        "metaDescription": "Precast boundary wall installation at Palmiera within The Oasis, Dubai. See the project scope, teams and related services."
       },
       "ar": {
-        "title": "الأسوار المحيطة في Palmiera ضمن The Oasis",
+        "title": "الأسوار المحيطة سابقة الصب في Palmiera ضمن The Oasis",
         "category": "الأسوار الخرسانية سابقة الصب",
         "summary": "تركيب أسوار خرسانية سابقة الصب في Palmiera Oasis، ضمن مشروع The Oasis في Al Lusaily.",
         "body": [
@@ -619,8 +619,8 @@
         "scope": [
           "تركيب أسوار خرسانية سابقة الصب"
         ],
-        "metaTitle": "أسوار سابقة الصب في Palmiera، The Oasis",
-        "metaDescription": "تركيب أسوار خرسانية سابقة الصب في Palmiera Oasis ضمن مشروع The Oasis، دبي."
+        "metaTitle": "أسوار Palmiera، The Oasis",
+        "metaDescription": "تركيب أسوار بريكاست في Palmiera ضمن The Oasis بدبي. تعرّف على نطاق العمل والجهات والخدمات المرتبطة."
       }
     },
     {
@@ -646,7 +646,7 @@
         }
       },
       "en": {
-        "title": "Al Kharafi boundary walls",
+        "title": "Al Kharafi Precast Boundary Walls",
         "category": "Precast boundary walls",
         "summary": "Installation of precast boundary walls at the Al Kharafi project.",
         "body": [
@@ -655,11 +655,11 @@
         "scope": [
           "Installation of precast boundary walls"
         ],
-        "metaTitle": "Al Kharafi precast boundary walls",
-        "metaDescription": "Installation of precast boundary walls at the Al Kharafi project, Dubai."
+        "metaTitle": "Al Kharafi Precast Boundary Walls",
+        "metaDescription": "Precast boundary wall installation at Al Kharafi, Dubai. See the project scope, teams and related services."
       },
       "ar": {
-        "title": "الأسوار المحيطة في مشروع Al Kharafi",
+        "title": "الأسوار الخرسانية سابقة الصب في مشروع Al Kharafi",
         "category": "الأسوار الخرسانية سابقة الصب",
         "summary": "تركيب أسوار خرسانية سابقة الصب في مشروع Al Kharafi.",
         "body": [
@@ -668,8 +668,8 @@
         "scope": [
           "تركيب أسوار خرسانية سابقة الصب"
         ],
-        "metaTitle": "أسوار خرسانية سابقة الصب في Al Kharafi",
-        "metaDescription": "تركيب أسوار خرسانية سابقة الصب في مشروع Al Kharafi في دبي، الإمارات العربية المتحدة، ضمن أعمال MOULDEX للخرسانة سابقة الصب."
+        "metaTitle": "أسوار Al Kharafi سابقة الصب",
+        "metaDescription": "تركيب أسوار خرسانية سابقة الصب في مشروع Al Kharafi بدبي. تعرّف على نطاق العمل والجهات والخدمات المرتبطة."
       }
     }
   ]

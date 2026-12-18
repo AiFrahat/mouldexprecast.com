@@ -43,6 +43,9 @@ const homeCopy = localized(pages.home, lang);
   title={copy.metaTitle}
   description={copy.metaDescription}
   path={`services/${service.slug}`}
+  image={`/og/${service.slug}-${lang}.jpg`}
+  imageAlt={`${copy.title} — ${pick(site.brand.name, lang)}`}
+  service={{ name: copy.title, description: copy.summary, serviceType: copy.title }}
 >
   <PageHero
     lang={lang}
@@ -65,6 +68,7 @@ const homeCopy = localized(pages.home, lang);
               alt={pick(service.imageAlt, lang)}
               sizes="(min-width: 980px) 62vw, 100vw"
               loading="eager"
+              fetchpriority="high"
             />
           </div>
         </figure>

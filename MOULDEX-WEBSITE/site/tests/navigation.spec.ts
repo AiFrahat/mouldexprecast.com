@@ -93,7 +93,7 @@ test.describe('navigation and interactions', () => {
     const crumbs = page.locator('nav[aria-label] .breadcrumbs, .breadcrumbs');
     await expect(crumbs.locator('a[href="/en/"]')).toBeVisible();
     await expect(crumbs.locator('a[href="/en/services/"]')).toBeVisible();
-    await expect(crumbs.locator('[aria-current="page"]')).toContainText('Precast Claddings');
+    await expect(crumbs.locator('[aria-current="page"]')).toContainText('Precast Cladding Contractor');
     await crumbs.locator('a[href="/en/services/"]').click();
     await page.waitForURL('**/en/services/');
   });

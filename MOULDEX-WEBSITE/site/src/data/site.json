@@ -292,6 +292,10 @@
       "subjectPrefix": {
         "en": "Project enquiry",
         "ar": "استفسار عن مشروع"
+      },
+      "noscript": {
+        "en": "This form needs JavaScript to prepare the email draft. You can call +971 4 436 4243 or email info@mouldexprecast.com instead.",
+        "ar": "يحتاج هذا النموذج إلى JavaScript لإنشاء مسودة البريد الإلكتروني. يمكنك الاتصال على +971 4 436 4243 أو مراسلتنا على info@mouldexprecast.com."
       }
     },
     "notFoundTitle": {

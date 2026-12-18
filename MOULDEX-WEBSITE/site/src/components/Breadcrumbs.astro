@@ -14,6 +14,28 @@ interface Props {
 }
 const { lang, items } = Astro.props;
 const ui = site.ui;
+const siteUrl = Astro.site ?? new URL('https://mouldexprecast.com');
+const currentUrl = new URL(Astro.url.pathname, siteUrl).href;
+const breadcrumbItems = [
+  {
+    '@type': 'ListItem',
+    position: 1,
+    name: pick(ui.breadcrumbHome, lang),
+    item: new URL(`/${lang}/`, siteUrl).href,
+  },
+  ...items.map((item, index) => ({
+    '@type': 'ListItem',
+    position: index + 2,
+    name: item.label,
+    item: new URL(item.href ?? Astro.url.pathname, siteUrl).href,
+  })),
+];
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  '@id': `${currentUrl}#breadcrumb`,
+  itemListElement: breadcrumbItems,
+};
 ---
 <nav class="breadcrumbs" aria-label={pick(ui.breadcrumbAria, lang)}>
   <a href={`/${lang}/`}>{pick(ui.breadcrumbHome, lang)}</a>
@@ -32,3 +54,4 @@ const ui = site.ui;
     ))
   }
 </nav>
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd).replace(/</g, '\\u003c')} />

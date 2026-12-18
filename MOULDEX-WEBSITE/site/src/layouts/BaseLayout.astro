@@ -5,6 +5,12 @@ import type { Lang } from '../lib/types';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
+interface ServiceSchemaInput {
+  name: string;
+  description: string;
+  serviceType?: string;
+}
+
 interface Props {
   lang: Lang;
   title: string;
@@ -12,9 +18,12 @@ interface Props {
   /** Route path without the locale prefix, e.g. '' or 'services/precast-claddings'. */
   path: string;
   image?: string;
+  imageAlt?: string;
   type?: 'website' | 'article';
   fullTitle?: boolean;
   noindex?: boolean;
+  pageType?: 'WebPage' | 'AboutPage' | 'ContactPage' | 'CollectionPage';
+  service?: ServiceSchemaInput | null;
 }
 
 const {
@@ -23,30 +32,52 @@ const {
   description,
   path,
   image = '/og-image.jpg',
+  imageAlt,
   type = 'website',
   fullTitle = false,
   noindex = false,
+  pageType = 'WebPage',
+  service = null,
 } = Astro.props;
 
 const siteUrl = Astro.site ?? new URL('https://mouldexprecast.com');
+const siteRoot = new URL('/', siteUrl).href;
 const clean = path.replace(/^\/+|\/+$/g, '');
 const localized = clean ? `/${lang}/${clean}/` : `/${lang}/`;
 const canonical = new URL(localized, siteUrl).href;
-const other = lang === 'en' ? 'ar' : 'en';
-const otherUrl = new URL(clean ? `/${other}/${clean}/` : `/${other}/`, siteUrl).href;
 const ogImage = new URL(image, siteUrl).href;
 const pageTitle = fullTitle ? title : `${title} | ${pick(site.brand.name, lang)}`;
 const dir = isRtl(lang) ? 'rtl' : 'ltr';
 const brandName = pick(site.brand.name, lang);
-const orgDescription = pick(site.brand.shortDescription, lang);
+const imageAltText =
+  imageAlt ??
+  (lang === 'ar'
+    ? 'MOULDEX PRECAST — مقاول بريكاست في دبي والإمارات'
+    : 'MOULDEX PRECAST — precast contractor in Dubai and the UAE');
 
-const jsonLd = {
-  '@context': 'https://schema.org',
+const organizationId = `${siteRoot}#organization`;
+const websiteId = `${siteRoot}#website`;
+const logoId = `${siteRoot}#logo`;
+const webPageId = `${canonical}#webpage`;
+const serviceId = `${canonical}#service`;
+const logoUrl = new URL('/brand/mouldex-logo-full.png', siteUrl).href;
+
+const organization = {
   '@type': 'Organization',
+  '@id': organizationId,
   name: site.brand.legalName.en,
+  legalName: site.brand.legalName.en,
   alternateName: site.brand.name.en,
-  url: new URL('/', siteUrl).href,
-  logo: new URL('/brand/mouldex-logo-full.png', siteUrl).href,
+  url: siteRoot,
+  logo: {
+    '@type': 'ImageObject',
+    '@id': logoId,
+    url: logoUrl,
+    contentUrl: logoUrl,
+    width: 709,
+    height: 480,
+    caption: site.brand.name.en,
+  },
   description: site.brand.shortDescription.en,
   telephone: site.contact.phoneHref,
   faxNumber: site.contact.faxIntl.replace(/\s+/g, ''),
@@ -59,6 +90,63 @@ const jsonLd = {
   },
   areaServed: { '@type': 'Country', name: 'United Arab Emirates' },
   knowsLanguage: ['en', 'ar'],
+  contactPoint: [
+    {
+      '@type': 'ContactPoint',
+      telephone: site.contact.phoneHref,
+      email: site.contact.email,
+      contactType: 'project enquiries',
+      areaServed: 'AE',
+      availableLanguage: ['English', 'Arabic'],
+    },
+  ],
+};
+
+const website = {
+  '@type': 'WebSite',
+  '@id': websiteId,
+  url: siteRoot,
+  name: site.brand.name.en,
+  alternateName: site.brand.legalName.en,
+  inLanguage: ['en', 'ar'],
+  publisher: { '@id': organizationId },
+};
+
+const webPage = {
+  '@type': pageType,
+  '@id': webPageId,
+  url: canonical,
+  name: pageTitle,
+  description,
+  isPartOf: { '@id': websiteId },
+  about: { '@id': organizationId },
+  inLanguage: lang === 'ar' ? 'ar-AE' : 'en-AE',
+  publisher: { '@id': organizationId },
+  ...(service ? { mainEntity: { '@id': serviceId } } : {}),
+};
+
+const serviceNode = service
+  ? {
+      '@type': 'Service',
+      '@id': serviceId,
+      name: service.name,
+      serviceType: service.serviceType ?? service.name,
+      description: service.description,
+      url: canonical,
+      provider: { '@id': organizationId },
+      areaServed: [
+        { '@type': 'City', name: lang === 'ar' ? 'دبي' : 'Dubai' },
+        {
+          '@type': 'Country',
+          name: lang === 'ar' ? 'الإمارات العربية المتحدة' : 'United Arab Emirates',
+        },
+      ],
+    }
+  : null;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [organization, website, webPage, ...(serviceNode ? [serviceNode] : [])],
 };
 
 const activeLang = langFromPathname(Astro.url.pathname);
@@ -95,32 +183,49 @@ if (activeLang !== lang) {
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={imageAltText} />
     <meta property="og:locale" content={lang === 'ar' ? 'ar_AE' : 'en_AE'} />
     <meta property="og:locale:alternate" content={lang === 'ar' ? 'en_AE' : 'ar_AE'} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
-    <link rel="alternate" href={otherUrl} hreflang={other} />
+    <meta name="twitter:image:alt" content={imageAltText} />
 
     <link rel="preload" href="/fonts/archivo-latin-100900.woff2" as="font" type="font/woff2" crossorigin />
     {
       lang === 'ar' && (
-        <link
-          rel="preload"
-          href="/fonts/ibm-plex-sans-arabic-arabic-400.woff2"
-          as="font"
-          type="font/woff2"
-          crossorigin
-        />
+        <>
+          <link
+            rel="preload"
+            href="/fonts/ibm-plex-sans-arabic-arabic-400.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+          />
+          <link
+            rel="preload"
+            href="/fonts/ibm-plex-sans-arabic-arabic-600.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+          />
+          <link
+            rel="preload"
+            href="/fonts/ibm-plex-sans-arabic-arabic-700.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+          />
+        </>
       )
     }
 
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />
     <meta name="generator" content={Astro.generator} />
   </head>
-  <body class="page" data-lang={lang}>
+  <body class="page" data-lang={lang} data-page={clean || 'home'}>
     <a class="skip-link" href="#main">{pick(site.ui.skipToContent, lang)}</a>
     <Header lang={lang} />
     <main id="main" tabindex="-1">
