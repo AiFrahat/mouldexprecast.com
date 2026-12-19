@@ -61,13 +61,17 @@ const logoId = `${siteRoot}#logo`;
 const webPageId = `${canonical}#webpage`;
 const serviceId = `${canonical}#service`;
 const logoUrl = new URL('/brand/mouldex-logo-full.png', siteUrl).href;
+const brandAlternateNames = [
+  ...site.brand.alternateNames.en,
+  ...site.brand.alternateNames.ar,
+];
 
 const organization = {
   '@type': 'Organization',
   '@id': organizationId,
   name: site.brand.legalName.en,
   legalName: site.brand.legalName.en,
-  alternateName: site.brand.name.en,
+  alternateName: [site.brand.name.en, ...brandAlternateNames],
   url: siteRoot,
   logo: {
     '@type': 'ImageObject',
@@ -107,7 +111,7 @@ const website = {
   '@id': websiteId,
   url: siteRoot,
   name: site.brand.name.en,
-  alternateName: site.brand.legalName.en,
+  alternateName: [site.brand.legalName.en, ...brandAlternateNames],
   inLanguage: ['en', 'ar'],
   publisher: { '@id': organizationId },
 };

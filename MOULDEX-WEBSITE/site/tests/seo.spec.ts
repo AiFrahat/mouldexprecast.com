@@ -73,9 +73,21 @@ test.describe('SEO output and structured data', () => {
 
       const organization = graph.find((node: { '@type': string }) => node['@type'] === 'Organization');
       expect(organization?.['@id']).toBe('https://mouldexprecast.com/#organization');
+      expect(organization?.['alternateName']).toEqual(
+        expect.arrayContaining(['Mouldex Precast', 'Mouldex', 'مولدكس بريكاست', 'مولدكس']),
+      );
 
       const website = graph.find((node: { '@type': string }) => node['@type'] === 'WebSite');
       expect(website?.['@id']).toBe('https://mouldexprecast.com/#website');
+      expect(website?.name).toBe('Mouldex Precast');
+      expect(website?.['alternateName']).toEqual(
+        expect.arrayContaining([
+          'Mouldex Precast Contracting L.L.C',
+          'Mouldex Precast Contracting',
+          'مولدكس بريكاست',
+          'مولدكس',
+        ]),
+      );
 
       const webPage = graph.find(
         (node: { '@type': string }) => node['@type'] === expectedPageTypes[route.kind],
